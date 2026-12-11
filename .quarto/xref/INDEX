@@ -1,0 +1,14 @@
+{
+  "index.qmd": {
+    "index.html": "056c598b"
+  },
+  "module/adapt_materials.qmd": {
+    "adapt_materials.html": "6dcb0772"
+  },
+  "module/student_activity.qmd": {
+    "student_activity.html": "c6d8f61c"
+  },
+  "module/instructor_materials.qmd": {
+    "instructor_materials.html": "253a7fbf"
+  }
+}
