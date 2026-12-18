@@ -7,7 +7,10 @@ title: "**DNA Barcoding: Forensic Investigators**"
 
 This activity explores forensic uses of DNA barcoding and DNA reference datasets. You will work with data based on real forensic investigations in order to identify the species of a sample based on a small fragment of DNA.
 
-Before doing this activity, make sure to read about these case files here!
+## Introduction to the Case Files
+```{r, echo=FALSE, results='asis'}
+borrow_chapter(doc_path = "prework.qmd")
+```
 
 ## Part 1: What organism do your samples come from?
 
