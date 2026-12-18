@@ -1,5 +1,6 @@
 ---
-title: "**Instructor Guide: DNA Barcoding: Forensic Investigators**"
+title: "**Instructor Guide**"
+subtitle: "DNA Barcoding: Forensic Investigators"
 ---
 
 # **Materials**
