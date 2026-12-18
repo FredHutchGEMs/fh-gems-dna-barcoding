@@ -1,12 +1,13 @@
 ---
-title: "**Instructor Guide: {MODULE NAME}**"
+title: "**Instructor Guide**"
+subtitle: "DNA Barcoding: Forensic Investigators"
 ---
 
 # **Materials**
 
 <!-- To add the Google Doc, upload the docx file and set the sharing link to "everyone can view". To update, upload a docx of the same name in the same location (if done correctly, the link is unchanged). -->
 
-[Student Activity: Google Doc]({add link}){.content-button}
+[Student Activity: Google Doc](https://docs.google.com/document/d/15oZa2TNwvOFMxOf8mxBbP_P-TqDPpzXq/edit?usp=sharing&ouid=101727846555185296348&rtpof=true&sd=true){.content-button}
 
 [Student Activity: Word Doc](student_activity.docx){.content-button} 
 
@@ -16,13 +17,16 @@ title: "**Instructor Guide: {MODULE NAME}**"
 
 <!-- This section might include additional resources such as pre-readings or podcasts to supplement learning. -->
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis, luctus felis a, viverra odio. Proin sollicitudin sodales urna, a elementum velit cursus at. 
+2013 New York Times article entitled ["Herbal Supplements Are Not What They Seem"](https://www.nytimes.com/2013/11/05/science/herbal-supplements-are-often-not-what-they-seem.html?unlocked_article_code=1.nFA.NdG9._hW2wfRWe_wx&smid=url-share)
+
+Egg smuggling [ref #1](https://earthjournalism.net/stories/this-amazon-birds-eggs-are-black-market-gold-heres-why) and [ref %2](https://www.occrp.org/en/investigation/astronomical-money-how-smugglers-made-tens-of-millions-moving-rare-birds-around-the-world).
+
 
 # **Questions and Answer Key**
 
 [Student Activity: Questions Only](questions_only.docx){.content-button}
 
-[Student Activity: Answer Key]({add link}){.content-button}
+[Student Activity: Answer Key](https://docs.google.com/document/d/1Yh5iW6KW6x--H4JvOSo45mJfKFZWZehUrFqzMCBKQkM/edit?usp=sharing){.content-button}
 
 Please request access to the key below by emailing **gems at fredhutch.org**.
 
