@@ -4,6 +4,6 @@ Describe the module.
 
 # **Description**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis, luctus felis a, viverra odio. Proin sollicitudin sodales urna, a elementum velit cursus at. Nunc dapibus, lacus sed fringilla laoreet, dolor nibh facilisis eros, eu placerat sapien dui at enim.
+This activity explores forensic uses of DNA barcoding and DNA reference datasets. In the prework, students will read about two real-life cases using DNA barcoding and consider the legal and biological consequences. In the lab module, students will walk through using online genomic reference databases and interpret their results within the framework of a forensic case study.
 
 [Student Activity](module/student_activity.qmd){.nav-button} [Instructor Materials](module/instructor_materials.qmd){.nav-button} [Adapt this Activity!](module/adapt_materials.qmd){.nav-button}

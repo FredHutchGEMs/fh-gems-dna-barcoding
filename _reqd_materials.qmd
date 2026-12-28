@@ -1,4 +1,18 @@
 
 # **Required Materials**
 
-Vestibulum mollis tempus commodo. Sed maximus mauris ipsum, a convallis velit rutrum a. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus malesuada turpis ac augue tempor, id vulputate justo interdum. 
+Students will need: 
+
+- A device that accesses the internet. 
+- Access to the BOLD website: <https://id.boldsystems.org/>. 
+- Access to BLASTn on the NCBI website: <https://blast.ncbi.nlm.nih.gov/Blast.cgi>
+- Ability to download toy data hosted at: <https://genomicseducation.org/data/barcoding_devils_claw_rbcL.fasta>
+
+::: callout-warning
+## This content contains URLs
+
+We suggest confirming links are still active prior to running this activity.
+
+Link: [BOLD website](https://id.boldsystems.org/).
+Link: [NCBI Blast Search](https://blast.ncbi.nlm.nih.gov/Blast.cgi).
+:::

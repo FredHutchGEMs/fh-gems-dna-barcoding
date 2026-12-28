@@ -1,37 +1,7 @@
-# 💎 GEMs OTTR Template
 
-The goal of this template is to make it easier to make consistently structured modules for the Genomics Education Modules (GEMs) Program, a collaborative project between Fred Hutch Cancer Center and community college faculty partners.
+# 💎 Genomics Education Modules: DNA Barcoding
 
-Our team focuses specifically on [genomic data science](https://www.genome.gov/about-genomics/fact-sheets/Genomic-Data-Science), an interdisciplinary field that combines both biology and computational skills. Here, you will be able to find links to our modules to use in the classroom or workplace.
-
-Find out more about us and download resources on our website. GEMs is funded by the National Human Genome Research Institute [1R25HG013489](https://reporter.nih.gov/search/SjWuEKrSVEGVaHvRb9L-vg/project-details/10854368).
-
-🦦 This repository is based on a template from [ottrproject.org](https://www.ottrproject.org/getting_started.html). 
-
-## Content pages
-
-| File | What to change |
-| --- | --- |
-| `index.qmd` | Homepage; embeds subpages automatically |
-| `_description.qmd` | subpage with module description |
-| `_learning_objectives.qmd` | subpage with learning objectives |
-| `_timing.qmd` | subpage with timing, prereqs |
-| `_reqd_materials.qmd` | subpage with required materials |
-| `_evaluation.qmd` | subpage with links to surveys |
-| `instructor_materials.qmd` | Instructor-facing materials |
-| `adapt_materials.qmd` | "Adapting this Activity" guidance |
-
-## Cheatsheet
-
-Refer to the [cheatsheet](https://www.ottrproject.org/cheatsheets/ottr_quarto_website.html) for a quick reference on building your website with OTTR.
-
-## Contributing
-
-Contributions are welcome. Please read the [OTTR contributing guide](https://github.com/ottrproject/.github/blob/main/CONTRIBUTING.md).
-
-# 💎 {Module Title}
-
-This source code renders the module [{Module name}]({url the module renders to}). This Module is part of the Genomics Education Modules (GEMs) Program, led by [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). You can find out more about the project at [genomicseducation.org](https://genomicseducation.org).
+This source code renders the module [DNA Barcoding: Forensic Investigators](https://genomicseducation.org/fh-gems-dna-barcoding). This Module is part of the Genomics Education Modules (GEMs) Program, led by [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). You can find out more about the project at [genomicseducation.org](https://genomicseducation.org).
 
 If you would like to contribute to this material, file a GitHub issue or pull request in this repository or get in touch with us at **gems at fredhutch.org**.
 
@@ -44,11 +14,7 @@ Describe the module.
 
 # **Description**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
-rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis,
-luctus felis a, viverra odio. Proin sollicitudin sodales urna, a
-elementum velit cursus at. Nunc dapibus, lacus sed fringilla laoreet,
-dolor nibh facilisis eros, eu placerat sapien dui at enim.
+This activity explores forensic uses of DNA barcoding and DNA reference datasets. In the prework, students will read about two real-life cases using DNA barcoding and consider the legal and biological consequences. In the lab module, students will walk through using online genomic reference databases and interpret their results within the framework of a forensic case study.
 
 <a href="module/student_activity.qmd" class="nav-button">Student
 Activity</a>

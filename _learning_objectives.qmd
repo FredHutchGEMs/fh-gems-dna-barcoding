@@ -2,10 +2,11 @@
 
 # **Learning Objectives**
 
-1. Praesent eleifend rhoncus nulla. 
+1.  Consider the legal and biological consequences of using DNA barcoding as part of forensic investigations.
 
-2. Duis aliquam, urna eu scelerisque tincidunt.
+2.  Use online tools to compare sequence in fasta format to DNA barcoding reference databases.
 
-3. Nisi turpis tincidunt nunc, quis volutpat elit urna a massa. 
+3.  Explore species identification via DNA barcoding.
 
-4. Phasellus facilisis erat non risus ullamcorper.
+4.  Interpret DNA barcoding results within the framework of a forensic DNA investigation.
+

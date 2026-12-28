@@ -1,5 +1,6 @@
 ---
-title: "**Instructor Guide: {MODULE NAME}**"
+title: "**Overview**"
+subtitle: "DNA Barcoding: Forensic Investigators"
 ---
 
 {{< include _description.qmd >}}
