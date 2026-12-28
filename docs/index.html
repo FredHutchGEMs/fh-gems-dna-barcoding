@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Instructor Guide: {MODULE NAME} – {MODULE NAME}</title>
+<title>Overview – DNA Barcoding: Forensic Investigators</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-71607e515754792b1457471a13c0e9b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-15f17301ce5dca625040782d0cceba48.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -92,7 +92,7 @@ gtag('config', 'XXX', { 'anonymize_ip': true});
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">{MODULE NAME}</span>
+    <span class="navbar-title">DNA Barcoding: Forensic Investigators</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -102,7 +102,7 @@ gtag('config', 'XXX', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
+    <a class="nav-link" href="https://genomicseducation.org/fh-gems-dna-barcoding/module/student_activity.html"> 
 <span class="menu-text">Student Activity</span></a>
   </li>  
   <li class="nav-item">
@@ -139,7 +139,8 @@ gtag('config', 'XXX', { 'anonymize_ip': true});
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><strong>Instructor Guide: {MODULE NAME}</strong></h1>
+<h1 class="title"><strong>Overview</strong></h1>
+<p class="subtitle lead">DNA Barcoding: Forensic Investigators</p>
 </div>
 
 
@@ -161,7 +162,7 @@ Describe the module.
 -->
 <section id="description" class="level1">
 <h1><strong>Description</strong></h1>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis, luctus felis a, viverra odio. Proin sollicitudin sodales urna, a elementum velit cursus at. Nunc dapibus, lacus sed fringilla laoreet, dolor nibh facilisis eros, eu placerat sapien dui at enim.</p>
+<p>This activity explores forensic uses of DNA barcoding and DNA reference datasets. In the prework, students will read about two real-life cases using DNA barcoding and consider the legal and biological consequences. In the lab module, students will walk through using online genomic reference databases and interpret their results within the framework of a forensic case study.</p>
 <p><a href="./module/student_activity.html" class="nav-button">Student Activity</a> <a href="./module/instructor_materials.html" class="nav-button">Instructor Materials</a> <a href="./module/adapt_materials.html" class="nav-button">Adapt this Activity!</a></p>
 <!--
 Describe how long you expect the activity to take. Any details about modality are also helpful.
@@ -169,22 +170,46 @@ Describe how long you expect the activity to take. Any details about modality ar
 </section>
 <section id="timing-modality-prerequisites" class="level1">
 <h1><strong>Timing, Modality, Prerequisites</strong></h1>
-<p><strong>Timing:</strong> Pellentesque eleifend ac dui id vestibulum. Proin scelerisque semper nulla, eget ornare nulla interdum eget.</p>
-<p><strong>Modality:</strong> Ut lobortis porta ullamcorper.</p>
-<p><strong>Prerequisites:</strong> Nulla dui ex, scelerisque et sem eu, maximus viverra neque.</p>
+<p><strong>Timing:</strong></p>
+<ul>
+<li><p>Prework/Introductory Discussion: Approximately 30 minutes</p></li>
+<li><p>Lab: Approximately 1 hour (<a href="https://forms.gle/pgvLDMChG19pGjCq7">help us improve this estimate!</a>)</p></li>
+</ul>
+<p><strong>Modality:</strong> Can be run in-person or online. If students work in lab groups of 4, the mystery samples can be divided up among them.</p>
+<p><strong>Prerequisites:</strong> Students will benefit from a basic understanding of genome organization and taxonomic classification, as well as some awareness of PCR and genomic sequencing methods. We suggest this activity could accompany lectures that discuss the genome or PCR methods.</p>
 </section>
 <section id="required-materials" class="level1">
 <h1><strong>Required Materials</strong></h1>
-<p>Vestibulum mollis tempus commodo. Sed maximus mauris ipsum, a convallis velit rutrum a. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus malesuada turpis ac augue tempor, id vulputate justo interdum.</p>
+<p>Students will need:</p>
+<ul>
+<li>A device that accesses the internet.</li>
+<li>Access to the BOLD website: <a href="https://id.boldsystems.org/" class="uri">https://id.boldsystems.org/</a>.</li>
+<li>Access to BLASTn on the NCBI website: <a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" class="uri">https://blast.ncbi.nlm.nih.gov/Blast.cgi</a></li>
+<li>Ability to download toy data hosted at: <a href="https://genomicseducation.org/data/barcoding_devils_claw_rbcL.fasta" class="uri">https://genomicseducation.org/data/barcoding_devils_claw_rbcL.fasta</a></li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>This content contains URLs
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>We suggest confirming links are still active prior to running this activity.</p>
+<p>Link: <a href="https://id.boldsystems.org/">BOLD website</a>. Link: <a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi">NCBI Blast Search</a>.</p>
+</div>
+</div>
 <!-- Make sure to mention from where the learning objectives were derived. Check out the GSA learning framework, both at https://genetics-gsa.org/education/genetics-learning-framework/ and in the resources folder in this repository. -->
 </section>
 <section id="learning-objectives" class="level1">
 <h1><strong>Learning Objectives</strong></h1>
 <ol type="1">
-<li><p>Praesent eleifend rhoncus nulla.</p></li>
-<li><p>Duis aliquam, urna eu scelerisque tincidunt.</p></li>
-<li><p>Nisi turpis tincidunt nunc, quis volutpat elit urna a massa.</p></li>
-<li><p>Phasellus facilisis erat non risus ullamcorper.</p></li>
+<li><p>Consider the legal and biological consequences of using DNA barcoding as part of forensic investigations.</p></li>
+<li><p>Use online tools to compare sequence in fasta format to DNA barcoding reference databases.</p></li>
+<li><p>Explore species identification via DNA barcoding.</p></li>
+<li><p>Interpret DNA barcoding results within the framework of a forensic DNA investigation.</p></li>
 </ol>
 <!--
 Do not edit this file.
